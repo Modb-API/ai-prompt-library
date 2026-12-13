@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>行业提示词样例库 · Prompt library | ModbAPI</title>
+    <meta
+      name="description"
+      content="按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。"
+    />
+    <link
+      rel="canonical"
+      href="https://modb-api.github.io/ai-prompt-library/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="行业提示词样例库" />
+    <meta
+      property="og:description"
+      content="按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。"
+    />
+    <meta
+      property="og:url"
+      content="https://modb-api.github.io/ai-prompt-library/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Prompt library" />
+    <meta
+      name="twitter:description"
+      content="按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "行业提示词样例库",
+        "alternateName": "Prompt library",
+        "description": "按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。",
+        "url": "https://modb-api.github.io/ai-prompt-library/",
+        "inLanguage": "zh-CN",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"
+          ><b>M</b> ModbAPI　/　工具 24</a
+        ><a href="https://github.com/Modb-API/ai-prompt-library">GitHub ↗</a>
+      </nav>
+      <header>
+        <small>PROMPT LIBRARY</small>
+        <h1>行业提示词样例库</h1>
+        <p>按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。</p>
+      </header>
+      <section>
+        <form>
+          <label
+            >场景<select>
+              <option>电商 · 商品页</option>
+              <option>客服 · 工单</option>
+              <option>教育 · 练习</option>
+              <option>产品 · 访谈</option>
+              <option>工程 · 发布说明</option>
+              <option>运营 · 复盘</option>
+            </select></label
+          ><label
+            >读者<textarea rows="2" maxlength="20000" required>
+项目负责人</textarea></label
+          ><label
+            >自定义素材（可空，默认使用样本）<textarea
+              rows="4"
+              maxlength="20000"
+            ></textarea></label
+          ><label
+            >输出结构<select>
+              <option>分节短文</option>
+              <option>Markdown 表格</option>
+              <option>JSON 对象</option>
+            </select></label
+          >
+          <div class="actions"><button type="reset">恢复示例</button></div>
+        </form>
+        <aside>
+          <div class="actions">
+            <small>结果预览</small><button id="copy">复制结果</button>
+          </div>
+          <h2 id="headline" aria-live="polite"></h2>
+          <pre id="output"></pre>
+          <p id="tip"></p>
+          <span id="status" role="status"></span>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <h2>用示例核对结果</h2>
+          <p>
+            选择「运营 · 复盘」时，样本中签到率为 144/240，签到者问卷回收率为
+            72/144，分别是 60% 和 50%。
+          </p>
+        </div>
+        <div>
+          <h2>使用要点</h2>
+          <p>
+            先用样本检查交付结构，再替换为自己的材料。自定义输入时请根据新材料重写数字验收条件。
+          </p>
+        </div>
+      </article>
+      <h2>配套工具与教程</h2>
+      <div class="links">
+        <a href="https://modb-api.github.io/ai-model-guide/">模型指南 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/guide-claude-reviews.html"
+          >Claude Sonnet 和 Opus：发布说明怎么验收？ ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/claude-sonnet-4-6.html"
+          >claude-sonnet-4-6 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/claude-opus-4-6.html"
+          >claude-opus-4-6 ↗</a
+        ><a href="https://modb-api.github.io/prompt-matrix/"
+          >提示词批量生成器 · Prompt Matrix ↗</a
+        ><a href="https://modb-api.github.io/llm-blind-test/"
+          >AI 模型回答盲测台 · Blind Pair Review ↗</a
+        >
+      </div>
+      <footer>
+        <span>本地计算，输入内容不会上传。</span
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ai-prompt-library&amp;utm_content=tool"
+          >在 ModbAPI 核对模型和定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
