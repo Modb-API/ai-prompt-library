@@ -2,7 +2,7 @@
 
 按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。
 
-[打开工具](https://modb-api.github.io/ai-prompt-library/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-prompt-library&utm_content=readme)
+[打开工具](https://kit.modbapi.com/ai-prompt-library/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-prompt-library&utm_content=readme)
 
 ## 示例
 
@@ -16,4 +16,4 @@
 
 ## 配套资源
 
-[模型指南](https://modb-api.github.io/ai-model-guide/) · [Claude Sonnet 和 Opus：发布说明怎么验收？](https://modb-api.github.io/ai-model-guide/guide-claude-reviews.html) · [claude-sonnet-4-6](https://modb-api.github.io/ai-model-guide/claude-sonnet-4-6.html) · [claude-opus-4-6](https://modb-api.github.io/ai-model-guide/claude-opus-4-6.html) · [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/) · [AI 模型回答盲测台 · Blind Pair Review](https://modb-api.github.io/llm-blind-test/)
+[模型指南](https://guide.modbapi.com/) · [Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html) · [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html) · [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html) · [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/) · [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
